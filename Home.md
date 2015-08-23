@@ -1,7 +1,6 @@
-# Origin of the Plugin
-Taking example on a plugin developped but unfinished around the [lighbox.js](http://osvaldas.info/image-lightbox-responsive-touch-friendly) library
-I adapted it so that it really worked on a standard Wordpress Galley with no further Addon
-## Adding a slideshow
-The WebSite uses a responsive Theme base on [Twitter Boostrap](http://getbootstrap.com/): [Dev DM BootStrap](http://devdm.com/DevDmBootstrap3/)
-So bootstrap.js and bootstrap.css are already présents
-The shortcode SDS makes use of the BootStrap Carousel and adds a lighbox effect when clicking on a particular slide
+# Target of the Plugin:
+* this plugin is meant to display your post images in a dynamic and responsive way using [lighbox.js](http://osvaldas.info/image-lightbox-responsive-touch-friendly) library
+* It is also meant to display standard Wordpress Galleries in the way the [Jquery Lightbox Plugin]() makes it, the thumbss on their side are organised by the Jquery Masonry plugin, an example of it is drawn out of our [stay in Burgundy in 2015](http://rsmontreuil.fr/rando-bourgogne/)
+** I recently added the possibility to display a public Picasa Gallery this way (instead off just a simple link), an example of it is drawn out of our [first inline skating hike from Paris to London July 2015](http://rsmontreuil.fr/le-paris-londres-cest-parti/)
+*** That meant adding a Picasa media button at the top of Wordpress Editor
+** Previous Joomla Galleries are also displayed the same Way, an example of it is drawn out of our [stay in Burgundy in 2014](http://rsmontreuil.fr/bourgogne-le-cru-2014/)
